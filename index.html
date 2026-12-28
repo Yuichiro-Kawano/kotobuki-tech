@@ -36,7 +36,7 @@ nav{display:flex;gap:26px;font-weight:700;font-size:15px}nav a{text-decoration:n
 nav .go{background:var(--red);color:#fff;padding:0 18px;border-radius:4px}nav .go:hover{background:var(--red-d);color:#fff}
 @media(max-width:820px){nav a:not(.go){display:none}}
 </style>
-<div class="draft"><div class="wrap">試作版です。点線の欄は寿さんに確認してから埋めます。文章、ロゴ、写真も仮のものです。</div></div>
+<div class="draft"><div class="wrap">試作版です。点線の欄は寿さんに確認してから埋めます。文章とロゴ、一部の写真は仮のものです。</div></div>
 <header><div class="wrap">
 <a class="logo" href="#top">株式会社 <b>寿</b></a>
 <nav aria-label="ページ内の移動"><a href="#work">仕事内容</a><a href="#flow">据付の流れ</a><a href="#recruit">採用</a><a href="#company">会社概要</a><a class="go" href="#contact">お問い合わせ</a></nav>
@@ -44,7 +44,7 @@ nav .go{background:var(--red);color:#fff;padding:0 18px;border-radius:4px}nav .g
 
 <main id="top">
 <style>
-.hero{background:var(--red);color:#fff;overflow:hidden}
+.hero{background:linear-gradient(90deg,rgb(184 37 44/.94),rgb(184 37 44/.8) 38%,rgb(184 37 44/.6)),url(img/bg-hero.jpg) center 30%/cover var(--red);color:#fff;overflow:hidden}
 .hero .in{max-width:1440px;margin:0 auto;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);align-items:center;min-height:min(680px,82vh)}
 .hero .tx{padding:48px 0 48px max(clamp(18px,4vw,40px),calc((min(100vw,1440px) - 1120px)/2));position:relative;z-index:1}
 .hero h1{font-size:clamp(34px,4.1vw,56px);line-height:1.25}
@@ -80,7 +80,7 @@ nav .go{background:var(--red);color:#fff;padding:0 18px;border-radius:4px}nav .g
 </ul></div></section>
 
 <style>
-.flow{background:var(--steel);padding:clamp(60px,7vw,92px) 0}
+.flow{background:linear-gradient(rgb(213 223 220/.82),rgb(213 223 220/.82)),url(img/bg-flow.jpg) center 40%/cover var(--steel);padding:clamp(60px,7vw,92px) 0}
 .steps{list-style:none;margin:52px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:relative}
 .steps::before{content:"";position:absolute;left:0;right:0;top:27px;height:3px;background:var(--red)}
 .steps li{padding:76px 22px 0 0;position:relative}
@@ -114,16 +114,16 @@ nav .go{background:var(--red);color:#fff;padding:0 18px;border-radius:4px}nav .g
 </style>
 <section class="photos" id="photos"><div class="wrap">
 <h2>現場の写真</h2>
-<p class="note">いまは雰囲気を見るための仮の写真に、ぼかしを入れています。寿の現場ではありません。本番では寿の施工写真に差し替えます。</p>
-<div class="pa"><h3>自動倉庫の据付</h3><p class="want">差し替える写真：ラックの組立中、スタッカークレーン、完成後の全体</p>
-<div class="f"><figure><img src="img/asrs-1.jpg" alt="仮の写真：自動倉庫の通路とスタッカークレーン" loading="lazy"><figcaption>仮の写真</figcaption></figure><figure><img src="img/asrs-2.jpg" alt="仮の写真：パレット用の自動倉庫" loading="lazy"><figcaption>仮の写真</figcaption></figure><figure><img src="img/asrs-3.jpg" alt="仮の写真：高層ラックを見上げたところ" loading="lazy"><figcaption>仮の写真</figcaption></figure></div></div>
+<p class="note">自動倉庫の3枚は実際の施工現場です。コンベヤと測定の写真は雰囲気を見るための仮のもので、本番では施工写真に差し替えます。写真はすべてぼかしを入れています。</p>
+<div class="pa"><h3>自動倉庫の据付</h3><p class="want">ラックの建方から、スタッカークレーンの据付まで</p>
+<div class="f"><figure><img src="img/site-rack-front.jpg" alt="建方中の自動倉庫ラックを正面から見たところ。墜落防止のネットが張られている" loading="lazy"></figure><figure><img src="img/site-rack-up.jpg" alt="天井近くまで組み上がった自動倉庫ラックを見上げたところ" loading="lazy"></figure><figure><img src="img/site-floor.jpg" alt="床を養生し、墨出しの線を引いた据付前の倉庫" loading="lazy"></figure></div></div>
 <div class="pb"><div><h3>コンベヤの据付</h3><p class="want">差し替える写真：組立中、完成後の全体</p><div class="f"><figure><img src="img/conveyor-1.jpg" alt="仮の写真：物流センターのローラーコンベヤ" loading="lazy"><figcaption>仮の写真</figcaption></figure><figure><img src="img/conveyor-2.jpg" alt="仮の写真：上から見たコンベヤのライン" loading="lazy"><figcaption>仮の写真</figcaption></figure></div></div>
 <div><h3>測定と調整</h3><p class="want">差し替える写真：レベル出しや芯出しの手元</p><div class="f"><figure><img src="img/measure-1.jpg" alt="仮の写真：ダイヤルゲージで測っているところ" loading="lazy"><figcaption>仮の写真</figcaption></figure><figure><img src="img/measure-2.jpg" alt="仮の写真：ダイヤルゲージの目盛り" loading="lazy"><figcaption>仮の写真</figcaption></figure></div></div></div>
-<details><summary>仮の写真の出典</summary><p>すべてWikimedia Commonsの写真です。切り抜きとぼかしの加工をしています。CC BY-SA 4.0の写真は、加工後も同じライセンスです。</p><ul><li>自動倉庫1：<a href="https://commons.wikimedia.org/wiki/File:Almac%C3%A9n_Autom%C3%A1tico_Mini_Load.jpg">Ingenieria-logistica</a>、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja">CC BY-SA 4.0</a></li><li>自動倉庫2：<a href="https://commons.wikimedia.org/wiki/File:Automatisches_Hochregallager_mit_Regalbedienger%C3%A4ten.jpg">Gilgen Logistics AG</a>、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja">CC BY-SA 4.0</a></li><li>自動倉庫3：<a href="https://commons.wikimedia.org/wiki/File:Transelevador_unit_load.jpg">Ingenieria-logistica</a>、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja">CC BY-SA 4.0</a></li><li>コンベヤ1：<a href="https://commons.wikimedia.org/wiki/File:Ryder_managed_warehouse.jpg">Mike.dill01</a>、<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.ja">CC0</a></li><li>コンベヤ2：<a href="https://commons.wikimedia.org/wiki/File:Automated_conveyors_transport_bins_and_cartons_in_a_automated_warehouse.jpg">Gavin Blue</a>、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja">CC BY-SA 4.0</a></li><li>測定1：<a href="https://commons.wikimedia.org/wiki/File:Dial_Test_Indicator_in_Use.jpg">David English</a>、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja">CC BY-SA 4.0</a></li><li>測定2：<a href="https://commons.wikimedia.org/wiki/File:Dial_Indicator_in_Use.jpg">David English</a>、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja">CC BY-SA 4.0</a></li></ul></details>
+<details><summary>仮の写真の出典</summary><p>コンベヤと測定の写真は、Wikimedia Commonsの写真です。切り抜きとぼかしの加工をしています。CC BY-SA 4.0の写真は、加工後も同じライセンスです。</p><ul><li>コンベヤ1：<a href="https://commons.wikimedia.org/wiki/File:Ryder_managed_warehouse.jpg">Mike.dill01</a>、<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.ja">CC0</a></li><li>コンベヤ2：<a href="https://commons.wikimedia.org/wiki/File:Automated_conveyors_transport_bins_and_cartons_in_a_automated_warehouse.jpg">Gavin Blue</a>、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja">CC BY-SA 4.0</a></li><li>測定1：<a href="https://commons.wikimedia.org/wiki/File:Dial_Test_Indicator_in_Use.jpg">David English</a>、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja">CC BY-SA 4.0</a></li><li>測定2：<a href="https://commons.wikimedia.org/wiki/File:Dial_Indicator_in_Use.jpg">David English</a>、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja">CC BY-SA 4.0</a></li></ul></details>
 </div></section>
 
 <style>
-.rec{background:var(--ink);color:#fff;padding:clamp(60px,7vw,96px) 0}
+.rec{background:linear-gradient(rgb(35 31 32/.84),rgb(35 31 32/.84)),url(img/bg-recruit.jpg) center/cover var(--ink);color:#fff;padding:clamp(60px,7vw,96px) 0}
 .rec .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 64px;align-items:end}
 .rec p{margin:18px 0 26px;max-width:32em}
 .crew{max-width:520px;margin:28px 0 0}
